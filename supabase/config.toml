@@ -1,0 +1,4 @@
+# El webhook lo llama Stripe (sin sesión de usuario); su autenticidad se verifica con la firma.
+[functions.stripe-webhook]
+verify_jwt = false
+
